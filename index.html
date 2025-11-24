@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drag and Drop File Uploader</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <h1 class="assignment-header">Assignment No 3</h1>
+
+    <div class="container">
+      <h1 class="app-title">
+        <i class="fas fa-cloud-upload-alt"></i> Drag & Drop File Uploader
+      </h1>
+
+      <div class="upload-area" id="uploadArea">
+        <i class="fas fa-cloud-upload-alt upload-icon"></i>
+        <p class="upload-text">Drag & Drop your files here</p>
+        <p class="upload-hint">Supports: JPG, PNG, GIF (Max 5MB)</p>
+        <div class="browse-btn" id="browseBtn">Browse Files</div>
+        <input
+          type="file"
+          id="fileInput"
+          class="file-input"
+          accept="image/jpeg, image/png, image/gif"
+        />
+      </div>
+
+      <div class="error-message" id="errorMessage">
+        <i class="fas fa-exclamation-circle"></i>
+        <span id="errorText"
+          >Invalid file type. Please upload JPG, PNG, or GIF images only.</span
+        >
+      </div>
+
+      <div class="preview-container" id="previewContainer">
+        <h2 class="preview-title">
+          <i class="fas fa-image"></i> Image Preview
+        </h2>
+        <img src="" alt="Preview" class="image-preview" id="imagePreview" />
+        <div class="upload-info">
+          <span id="fileName">image.jpg</span>
+          <span id="fileSize">0 KB</span>
+        </div>
+
+        <div class="progress-container" id="progressContainer">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="upload-actions">
+          <button class="action-btn upload-btn" id="uploadBtn">
+            <i class="fas fa-upload"></i> Upload
+          </button>
+          <button class="action-btn cancel-btn" id="cancelBtn">
+            <i class="fas fa-times"></i> Cancel
+          </button>
+        </div>
+      </div>
+
+      <div class="gallery-container" id="galleryContainer">
+        <h2 class="gallery-title">
+          <i class="fas fa-images"></i> Uploaded Images
+        </h2>
+        <div class="gallery" id="imageGallery">
+          <!-- Gallery items will be added here dynamically -->
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Drag and Drop File Uploader with Preview & Progress Bar</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
